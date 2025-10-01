@@ -1,0 +1,46 @@
+{
+  "categories": [
+    {
+      "id": 5,
+      "name": "Quần"
+    },
+    {
+      "id": 6,
+      "name": "Áo"
+    }
+  ],
+  "products": [
+    {
+      "name": "Quần",
+      "categoryId": 5,
+      "price": 200,
+      "image": "http://res.cloudinary.com/dvtz1ca7r/image/upload/v1759286990/sdi8qzittnup9m1bcyan.jpg",
+      "status": "active",
+      "id": 1
+    },
+    {
+      "name": "Áo",
+      "categoryId": 6,
+      "price": 100,
+      "image": "http://res.cloudinary.com/dvtz1ca7r/image/upload/v1759286990/sdi8qzittnup9m1bcyan.jpg",
+      "status": "active",
+      "id": 2
+    },
+    {
+      "name": "Áo",
+      "categoryId": 6,
+      "price": 2222,
+      "image": "http://res.cloudinary.com/dvtz1ca7r/image/upload/v1759287534/jtj9xwucngewja3ntnkb.jpg",
+      "status": "active",
+      "id": 3
+    },
+    {
+      "name": "Áo",
+      "categoryId": 6,
+      "price": 99999,
+      "image": "http://res.cloudinary.com/dvtz1ca7r/image/upload/v1759287814/mxtauparkmyhtjjavgge.jpg",
+      "status": "active",
+      "id": 4
+    }
+  ]
+}
